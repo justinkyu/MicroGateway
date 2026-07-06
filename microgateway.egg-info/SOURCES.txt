@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+microgateway/__init__.py
+microgateway/__main__.py
+microgateway/cli.py
+microgateway/core.py
+microgateway.egg-info/PKG-INFO
+microgateway.egg-info/SOURCES.txt
+microgateway.egg-info/dependency_links.txt
+microgateway.egg-info/entry_points.txt
+microgateway.egg-info/top_level.txt
